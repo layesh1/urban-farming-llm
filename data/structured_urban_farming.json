@@ -1,0 +1,105 @@
+[
+  {
+    "id": "urban_farm_1_1758855935",
+    "title": "Urban Agriculture and Community Benefits",
+    "summary": "Urban agriculture includes community gardens, urban farms, and other practices that transform vacant lots or brownfields into productive spaces. It benefits communities by increasing property values, improving soil, reducing stormwater runoff, and promoting healthy eating and outdoor activity. However, environmental assessments and alternative growing methods may be necessary to address potential soil contamination.",
+    "key_topics": [
+      "urban agriculture",
+      "community benefits",
+      "environmental assessments"
+    ],
+    "initiatives": [
+      "EPA’s Brownfields Program",
+      "community garden creation"
+    ],
+    "benefits": [
+      "increased property values",
+      "improved access to fresh, healthy foods"
+    ],
+    "challenges": [
+      "soil contamination",
+      "environmental health risks"
+    ],
+    "source_url": "https://www.epa.gov/brownfields/urban-agriculture",
+    "extracted_at": "2025-09-26T03:05:21.274510+00:00",
+    "processed_at": "2025-09-26T03:05:35.168207+00:00"
+  },
+  {
+    "id": "urban_farm_2_1758855938",
+    "title": "Urban Agriculture and Innovative Production",
+    "summary": "The USDA supports urban, small-scale, and innovative producers through technical and financial assistance for various operations, including community farms, rooftop and vertical farms, and hydroponic systems. These initiatives aim to enhance local food production, foster community collaboration, and build climate-resilient food systems.",
+    "key_topics": [
+      "urban agriculture",
+      "innovative production",
+      "community collaboration"
+    ],
+    "initiatives": [
+      "Urban Agriculture and Innovative Production Grants",
+      "Cooperative Agreements for Composting and Food Waste Reduction"
+    ],
+    "benefits": [
+      "Provides healthy, local food",
+      "Encourages economic development",
+      "Expands community greenspaces",
+      "Fosters climate-resilient practices"
+    ],
+    "challenges": [
+      "Barriers to urban farmers",
+      "Infrastructure needs for composting and food waste reduction"
+    ],
+    "source_url": "https://www.usda.gov/topics/urban",
+    "extracted_at": "2025-09-26T03:05:22.837701+00:00",
+    "processed_at": "2025-09-26T03:05:38.964412+00:00"
+  },
+  {
+    "id": "urban_farm_3_1758855942",
+    "title": "Urban Farming: A Sustainable Solution for City Living",
+    "summary": "Urban farming transforms city spaces into sustainable food sources, addressing issues like climate change and resource scarcity. It leverages innovative techniques such as vertical farming and aquaponics to maximize efficiency, while offering environmental, social, and economic benefits despite challenges like space constraints and soil contamination.",
+    "key_topics": [
+      "urban farming techniques",
+      "environmental benefits of urban farming",
+      "social impact of urban agriculture"
+    ],
+    "initiatives": [
+      "victory gardens of World War II",
+      "community gardens in 1970s New York"
+    ],
+    "benefits": [
+      "reduction of food miles and carbon emissions",
+      "promotion of biodiversity",
+      "enhanced food security"
+    ],
+    "challenges": [
+      "limited space in urban areas",
+      "soil contamination"
+    ],
+    "source_url": "https://sustainablereview.com/urban-farming/",
+    "extracted_at": "2025-09-26T03:05:24.407887+00:00",
+    "processed_at": "2025-09-26T03:05:42.650991+00:00"
+  },
+  {
+    "id": "urban_farm_4_1758855946",
+    "title": "Urban Agriculture: Tackling Challenges with Innovation",
+    "summary": "This content highlights the importance of urban agriculture in addressing complex challenges such as food security, climate resilience, and sustainable development. It emphasizes the role of knowledge, innovation, and community-driven initiatives in creating healthy and sustainable urban environments.",
+    "key_topics": [
+      "Agriculture",
+      "Climate-Smart Agriculture",
+      "Urban Development"
+    ],
+    "initiatives": [
+      "Climate Resilient Irrigation",
+      "Community-Driven Development"
+    ],
+    "benefits": [
+      "Improved food security",
+      "Enhanced climate resilience"
+    ],
+    "challenges": [
+      "Intertwined urban challenges",
+      "Need for sustainable infrastructure"
+    ],
+    "source_url": "https://www.worldbank.org/en/topic/urbandevelopment/brief/urban-agriculture",
+    "extracted_at": "2025-09-26T03:05:26.150187+00:00",
+    "processed_at": "2025-09-26T03:05:46.882887+00:00"
+  }
+]
